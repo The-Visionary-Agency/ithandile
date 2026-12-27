@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b40">
+  <title>Privacy &amp; Legal | Ithandile Group (Pty) Ltd</title>
+  <meta name="description" content="Privacy notice and legal notice for Ithandile Group (Pty) Ltd, Johannesburg, Gauteng, South Africa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #0b3b40;
+      --navy: #061f3a;
+      --amber: #f28c28;
+      --amber-hover: #ff9d3d;
+      --mint: #eef3f1;
+      --ink: #152e31;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      font: 17px/1.6 'Barlow', system-ui, sans-serif;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      line-height: 1.05;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5.6rem);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    :focus-visible {
+      outline: 3px solid #2b7de9;
+      outline-offset: 2px;
+    }
+
+    .wrap {
+      padding: 80px max(20px, calc((100% - 1160px) / 2));
+    }
+
+    .dark {
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .tape {
+      height: 14px;
+      background: repeating-linear-gradient(-45deg, var(--amber) 0 18px, var(--teal) 18px 36px);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border: 2px solid var(--amber);
+      background: var(--amber);
+      color: var(--teal);
+      font: 600 1rem 'Barlow', system-ui, sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--amber-hover);
+      border-color: var(--amber-hover);
+    }
+
+    /* Header */
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 12px max(20px, calc((100% - 1160px) / 2));
+      background: #fff;
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .brand {
+      width: min(340px, 100%);
+      height: auto;
+    }
+
+    .contact-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 20px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 2px;
+      font: 600 0.9rem/1.5 'Barlow', system-ui, sans-serif;
+    }
+
+    .contact-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline var(--amber) 2px;
+      text-underline-offset: 3px;
+    }
+
+    .icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .social-fb {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .social-fb:hover {
+      background: var(--teal);
+    }
+
+    /* Primary sticky navigation */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 22px;
+      padding: 10px 20px;
+      background: var(--teal);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+    }
+
+    .site-nav a:not(.btn):hover {
+      text-decoration: underline var(--amber) 3px;
+      text-underline-offset: 4px;
+    }
+
+    .site-nav .btn {
+      padding: 6px 20px;
+      border-radius: 999px;
+      color: var(--navy);
+    }
+
+    /* Policy document */
+    .doc {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    .doc h2 {
+      font-size: 1.8rem;
+      margin: 36px 0 8px;
+    }
+
+    .doc p {
+      margin-bottom: 12px;
+    }
+
+    .doc p a:not(.btn) {
+      text-underline-offset: 3px;
+    }
+
+    .doc .back-link {
+      margin-top: 28px;
+    }
+
+    .toc {
+      padding: 18px 24px;
+      background: var(--mint);
+      border-left: 5px solid var(--amber);
+      columns: 2 240px;
+      column-gap: 24px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 3px 0;
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      text-decoration: underline var(--amber) 2px;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 800px) {
+      .site-nav {
+        position: static;
+        gap: 8px 16px;
+      }
+
+      .wrap {
+        padding-top: 56px;
+        padding-bottom: 56px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html">
+      <img class="brand" src="img/logo-full.png" alt="Ithandile Group (Pty) Ltd. Supporting mining, building safer workplaces, delivering solutions">
+    </a>
+    <div class="contact-group">
+      <address class="contact-list">
+        <a href="tel:+27797585058">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          079 758 5058
+        </a>
+        <a href="tel:+27726410416">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          072 641 0416
+        </a>
+        <a href="https://wa.me/27812760166" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          081 276 0166 (WhatsApp)
+        </a>
+        <a href="mailto:info@ithandilegroup.com">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@ithandilegroup.com
+        </a>
+      </address>
+      <a class="social-fb" href="https://web.facebook.com/profile.php?id=61593750668238" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About Us</a>
+    <a href="index.html#services">Our Services</a>
+    <a href="index.html#why">Why Choose Us</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#quote">Contact Us</a>
+    <a class="btn" href="index.html#quote">Request a Quote</a>
+  </nav>
+
+  <main>
+    <section class="wrap dark">
+      <h1>Privacy &amp; Legal</h1>
+      <p>How we handle your personal information. Last updated December 2026.</p>
+    </section>
+
+    <div class="tape" aria-hidden="true"></div>
+
+    <div class="doc">
+      <div class="toc" role="navigation" aria-label="Table of contents">
+        <a href="#p0">Who we are</a>
+        <a href="#p1">What we collect</a>
+        <a href="#p2">Why we use it</a>
+        <a href="#p3">The quote form</a>
+        <a href="#p4">Sharing and transfers</a>
+        <a href="#p5">Keeping it safe</a>
+        <a href="#p6">Your rights</a>
+        <a href="#p7">Complaints</a>
+        <a href="#p8">Legal notice</a>
+      </div>
+
+      <h2 id="p0">Who we are</h2>
+      <p>Ithandile Group (Pty) Ltd, based in Johannesburg, Gauteng, South Africa, is responsible for the personal information described here. Contact us about privacy at <a href="mailto:info@ithandilegroup.com">info@ithandilegroup.com</a>.</p>
+      <p>This notice covers our website and enquiries. It does not cover information handled while delivering services to clients, such as workplace screening records.</p>
+
+      <h2 id="p1">What we collect</h2>
+      <p>When you use the quote form, email, call or WhatsApp us, we receive your name, company, contact details and whatever you tell us about your requirements. It comes from you or someone contacting us for your company. Please do not send health information or other people’s personal details in an enquiry.</p>
+
+      <h2 id="p2">Why we use it</h2>
+      <p>We use it to answer your enquiry, prepare quotations, deliver services and meet legal obligations. We rely on your consent, steps needed to conclude or perform a contract, legal duties and our legitimate interest in responding to business enquiries, as POPIA allows.</p>
+      <p>Giving us information is voluntary, but without contact details and a description of your needs we may be unable to reply or quote.</p>
+
+      <h2 id="p3">The quote form</h2>
+      <p>The form prepares a message in your own email app. Nothing is sent until you press send, and the website keeps no copy.</p>
+
+      <h2 id="p4">Sharing and transfers</h2>
+      <p>We do not sell your personal information. It may be handled by providers that run our email, messaging and website, and disclosed where the law requires. Some providers may process it outside South Africa; section 72 of POPIA governs such transfers.</p>
+      <p>Our website loads fonts from Google, so Google receives technical details such as your IP address. Our web host may record similar details. WhatsApp and social media links take you to services with their own privacy policies.</p>
+
+      <h2 id="p5">Keeping it safe</h2>
+      <p>We take reasonable steps to protect your information, and keep it only as long as needed for the purpose it was collected or as the law requires.</p>
+
+      <h2 id="p6">Your rights</h2>
+      <p>You may ask what information we hold about you, ask us to correct or delete it, object to our using it, or withdraw consent. Email <a href="mailto:info@ithandilegroup.com">info@ithandilegroup.com</a>. You may also object to direct marketing at any time.</p>
+
+      <h2 id="p7">Complaints</h2>
+      <p>Please contact us first so we can try to resolve it. You may also complain to the Information Regulator (South Africa) using POPIA Form 5: <a href="mailto:POPIAComplaints@inforegulator.org.za">POPIAComplaints@inforegulator.org.za</a>, 010 023 5200, <a href="https://inforegulator.org.za" target="_blank" rel="noopener noreferrer">inforegulator.org.za</a>.</p>
+
+      <h2 id="p8">Legal notice</h2>
+      <p>This website is operated by Ithandile Group (Pty) Ltd. Its information is general and is not legal or safety advice. Service scope, pricing and terms are confirmed in a written quotation. Trademarks, logos and content on this site belong to Ithandile Group (Pty) Ltd.</p>
+      <p class="back-link"><a class="btn" href="index.html">Back to website</a></p>
+    </div>
+  </main>
+
+  <footer class="wrap dark">&copy; 2026 Ithandile Group (Pty) Ltd. All rights reserved.</footer>
+</body>
+</html>

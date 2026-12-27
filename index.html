@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b40">
+  <title>Ithandile Group (Pty) Ltd | Mining contractor support services</title>
+  <meta name="description" content="Compliance administration, safety documentation, cleaning coordination and PPE sourcing for mining contractors. Johannesburg, Gauteng.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #0b3b40;
+      --navy: #061f3a;
+      --amber: #f28c28;
+      --amber-hover: #ff9d3d;
+      --mint: #eef3f1;
+      --ink: #152e31;
+      --border: #c5ccd4;
+      --input-border: #8c99a8;
+      --wa-green: #12833f;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 72px;
+    }
+
+    body {
+      font: 17px/1.6 'Barlow', system-ui, sans-serif;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    h1, h2, h3, summary {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      line-height: 1.05;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 5.6rem);
+    }
+
+    h2 {
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      margin-bottom: 24px;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    :focus-visible {
+      outline: 3px solid #2b7de9;
+      outline-offset: 2px;
+    }
+
+    /* Layout helpers */
+    .wrap {
+      padding: 80px max(20px, calc((100% - 1160px) / 2));
+    }
+
+    .dark {
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .light {
+      background: var(--mint);
+    }
+
+    .tape {
+      height: 14px;
+      background: repeating-linear-gradient(-45deg, var(--amber) 0 18px, var(--teal) 18px 36px);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border: 2px solid var(--amber);
+      background: var(--amber);
+      color: var(--teal);
+      font: 600 1rem 'Barlow', system-ui, sans-serif;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--amber-hover);
+      border-color: var(--amber-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: inherit;
+      border-color: currentColor;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: currentColor;
+    }
+
+    /* Header */
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 12px max(20px, calc((100% - 1160px) / 2));
+      background: #fff;
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .brand {
+      width: min(340px, 100%);
+      height: auto;
+    }
+
+    .contact-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px 20px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 2px;
+      font: 600 0.9rem/1.5 'Barlow', system-ui, sans-serif;
+    }
+
+    .contact-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline var(--amber) 2px;
+      text-underline-offset: 3px;
+    }
+
+    .icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .social-fb {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease;
+    }
+
+    .social-fb:hover {
+      background: var(--teal);
+    }
+
+    /* Primary sticky navigation */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 22px;
+      padding: 10px 20px;
+      background: var(--teal);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+    }
+
+    .site-nav a:not(.btn):hover {
+      text-decoration: underline var(--amber) 3px;
+      text-underline-offset: 4px;
+    }
+
+    .site-nav .btn {
+      padding: 6px 20px;
+      border-radius: 999px;
+      color: var(--navy);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding-left: max(20px, calc((100% - 1160px) / 2));
+      background: var(--teal);
+      color: #fff;
+    }
+
+    .hero-copy {
+      align-self: center;
+      padding: 80px 40px 80px 0;
+    }
+
+    .hero-copy p {
+      font-size: 1.25rem;
+      margin: 20px 0 28px;
+      max-width: 34ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero img {
+      width: 100%;
+      height: auto;
+      align-self: center;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%);
+      mask-image: linear-gradient(90deg, transparent, #000 30%);
+    }
+
+    /* Sections */
+    .two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 48px;
+      align-items: start;
+    }
+
+    .two > * {
+      min-width: 0;
+    }
+
+    .about-copy p + p {
+      margin-top: 14px;
+    }
+
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+
+    summary {
+      font-size: 1.6rem;
+      cursor: pointer;
+    }
+
+    summary::marker {
+      color: var(--amber);
+    }
+
+    details p {
+      margin: 8px 0;
+      max-width: 65ch;
+    }
+
+    details a {
+      display: inline-block;
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
+
+    .four {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .four > div {
+      min-width: 0;
+      border-top: 4px solid var(--amber);
+      padding-top: 14px;
+    }
+
+    .four h3 {
+      margin-bottom: 8px;
+    }
+
+    .gal {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gal figure {
+      min-width: 0;
+    }
+
+    .gal img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .gal figcaption {
+      padding-top: 8px;
+      font-weight: 600;
+    }
+
+    /* Contact & quote form */
+    .contact-details {
+      margin-top: 20px;
+      line-height: 1.9;
+    }
+
+    .contact-details a {
+      text-underline-offset: 3px;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+      padding: 28px;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-weight: 600;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      min-width: 0;
+      padding: 10px 12px;
+      border: 1px solid var(--input-border);
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    form small {
+      line-height: 1.45;
+      color: #365054;
+    }
+
+    /* Footer */
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin: 14px 0 18px;
+    }
+
+    .links a,
+    footer p a {
+      text-underline-offset: 3px;
+    }
+
+    /* Floating WhatsApp button */
+    .wa-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 20;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--wa-green);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .wa-float:hover {
+      background: #0e6c33;
+    }
+
+    /* Responsive */
+    @media (max-width: 800px) {
+      .site-nav {
+        position: static;
+        gap: 8px 16px;
+      }
+
+      .hero, .two, .four, .gal {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero {
+        padding-left: 0;
+      }
+
+      .hero-copy {
+        padding: 56px 20px;
+      }
+
+      .hero img {
+        aspect-ratio: 3 / 2;
+        -webkit-mask-image: none;
+        mask-image: none;
+      }
+
+      .wrap {
+        padding-top: 56px;
+        padding-bottom: 56px;
+      }
+
+      footer.wrap {
+        padding-bottom: 92px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top">
+      <img class="brand" src="img/logo-full.png" alt="Ithandile Group (Pty) Ltd. Supporting mining, building safer workplaces, delivering solutions">
+    </a>
+    <div class="contact-group">
+      <address class="contact-list">
+        <a href="tel:+27797585058">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          079 758 5058
+        </a>
+        <a href="tel:+27726410416">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          072 641 0416
+        </a>
+        <a href="https://wa.me/27812760166" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          081 276 0166 (WhatsApp)
+        </a>
+        <a href="mailto:info@ithandilegroup.com">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@ithandilegroup.com
+        </a>
+      </address>
+      <a class="social-fb" href="https://web.facebook.com/profile.php?id=61593750668238" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="#top">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Our Services</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#quote">Contact Us</a>
+    <a class="btn" href="#quote">Request a Quote</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Keep your mining crew compliant and site-ready</h1>
+        <p>Integrated support services for mining contractors, from compliance paperwork to cleaning and PPE.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#quote">Request a quote</a>
+          <a class="btn btn-outline" href="#services">See our services</a>
+        </div>
+      </div>
+      <img src="img/truck.jpg" alt="Mining truck at sunset" fetchpriority="high" decoding="async">
+    </section>
+
+    <div class="tape" aria-hidden="true"></div>
+
+    <section class="wrap" id="services">
+      <h2>Our services</h2>
+      <details name="services" open>
+        <summary>Mining Contractor Compliance Administration</summary>
+        <p>Document tracking, compliance coordination and follow-up of outstanding requirements.</p>
+        <a href="#quote" data-service="Mining Contractor Compliance Administration">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Contractor Onboarding &amp; Document Management</summary>
+        <p>Structured onboarding packs, document registers and expiry-date monitoring.</p>
+        <a href="#quote" data-service="Contractor Onboarding &amp; Document Management">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Workplace Safety Documentation &amp; Registers</summary>
+        <p>Safety-file support, policies, action registers and documentation control.</p>
+        <a href="#quote" data-service="Workplace Safety Documentation &amp; Registers">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Workplace Substance-Risk Programme Coordination</summary>
+        <p>Coordination support for workplace alcohol and substance-risk programmes.</p>
+        <a href="#quote" data-service="Workplace Substance-Risk Programme Coordination">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Digital Document Management &amp; Reporting</summary>
+        <p>Digital filing, reminders, draft reports and monthly compliance dashboards.</p>
+        <a href="#quote" data-service="Digital Document Management &amp; Reporting">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Industrial Cleaning Coordination</summary>
+        <p>Coordination of industrial and workplace cleaning requirements.</p>
+        <a href="#quote" data-service="Industrial Cleaning Coordination">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>PPE &amp; Safety Consumables Sourcing</summary>
+        <p>Help sourcing personal protective equipment and workplace consumables.</p>
+        <a href="#quote" data-service="PPE &amp; Safety Consumables Sourcing">Ask for a quote on this</a>
+      </details>
+      <details name="services">
+        <summary>Outsourced Compliance &amp; Administrative Support</summary>
+        <p>Flexible back-office support to keep records organised and tasks moving.</p>
+        <a href="#quote" data-service="Outsourced Compliance &amp; Administrative Support">Ask for a quote on this</a>
+      </details>
+    </section>
+
+    <section class="wrap light two" id="about">
+      <div class="about-copy">
+        <h2>About us</h2>
+        <p>Ithandile Group (Pty) Ltd supports mining contractors and industrial businesses with compliance administration, safety documentation, cleaning coordination and the supply of PPE and safety consumables.</p>
+        <p>Based in Johannesburg, Gauteng, we help your team keep records organised, programmes coordinated and sites ready, so you can focus on the work.</p>
+      </div>
+      <img src="img/team.jpg" alt="Mining compliance team" loading="lazy" decoding="async">
+    </section>
+
+    <section class="wrap" id="why">
+      <h2>Why choose us</h2>
+      <div class="four">
+        <div>
+          <h3>Compliance-focused</h3>
+          <p>Every service is built around mining contractor requirements and documentation.</p>
+        </div>
+        <div>
+          <h3>Safety first</h3>
+          <p>We help you keep records, registers and programmes organised and audit-ready.</p>
+        </div>
+        <div>
+          <h3>Reliable and responsive</h3>
+          <p>Clear communication and dependable turnaround from enquiry to delivery.</p>
+        </div>
+        <div>
+          <h3>One partner, many services</h3>
+          <p>Compliance, cleaning, PPE supply and admin support through a single contact.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap light" id="gallery">
+      <h2>Gallery</h2>
+      <div class="gal">
+        <figure>
+          <img src="img/testing.jpg" alt="Breathalyser testing on site" loading="lazy" decoding="async">
+          <figcaption>Breathalyser testing on site</figcaption>
+        </figure>
+        <figure>
+          <img src="img/kit.jpg" alt="Drug test kit and breathalyser" loading="lazy" decoding="async">
+          <figcaption>Drug test kit and breathalyser</figcaption>
+        </figure>
+        <figure>
+          <img src="img/records.jpg" alt="Drug and alcohol screening records" loading="lazy" decoding="async">
+          <figcaption>Drug and alcohol screening records</figcaption>
+        </figure>
+        <figure>
+          <img src="img/team.jpg" alt="Mining compliance team" loading="lazy" decoding="async">
+          <figcaption>Mining compliance team</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap dark two" id="quote">
+      <div>
+        <h2>Tell us what you need</h2>
+        <p>We will come back to you with a practical way forward.</p>
+        <p class="contact-details">
+          <a href="tel:+27797585058">079 758 5058</a><br>
+          <a href="tel:+27726410416">072 641 0416</a><br>
+          <a href="https://wa.me/27812760166" target="_blank" rel="noopener noreferrer">081 276 0166 (WhatsApp)</a><br>
+          <a href="mailto:info@ithandilegroup.com">info@ithandilegroup.com</a><br>
+          Johannesburg, Gauteng, South Africa
+        </p>
+      </div>
+
+      <form id="quote-form">
+        <label for="q-name">
+          Name / company
+          <input id="q-name" name="name" type="text" autocomplete="name" required>
+        </label>
+        <label for="q-email">
+          Email address
+          <input id="q-email" name="email" type="email" autocomplete="email" required>
+        </label>
+        <label for="q-service">
+          Service required
+          <select id="q-service" name="service">
+            <option>Mining Contractor Compliance Administration</option>
+            <option>Contractor Onboarding &amp; Document Management</option>
+            <option>Workplace Safety Documentation &amp; Registers</option>
+            <option>Workplace Substance-Risk Programme Coordination</option>
+            <option>Digital Document Management &amp; Reporting</option>
+            <option>Industrial Cleaning Coordination</option>
+            <option>PPE &amp; Safety Consumables Sourcing</option>
+            <option>Outsourced Compliance &amp; Administrative Support</option>
+          </select>
+        </label>
+        <label for="q-help">
+          How can we help?
+          <textarea id="q-help" name="help" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Open email to send</button>
+        <small>This opens your email app with your enquiry filled in. Press send there.</small>
+      </form>
+    </section>
+  </main>
+
+  <div class="tape" aria-hidden="true"></div>
+
+  <footer class="wrap dark">
+    <h3>Together we build safer workplaces</h3>
+    <div class="links">
+      <a href="https://za.linkedin.com/company/ithandilegroup-pty-ltd" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://web.facebook.com/profile.php?id=61593750668238" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.instagram.com/ithandilegroup" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/IthandileGroup" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.tiktok.com/@ithandilegroup" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://www.youtube.com/@ithandilegroup" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </div>
+    <p>&copy; 2026 Ithandile Group (Pty) Ltd. All rights reserved. <a href="privacy.html">Privacy &amp; Legal</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/27812760166" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+
+  <script>
+    (() => {
+      const form = document.getElementById('quote-form');
+      if (!form) return;
+
+      const serviceSelect = document.getElementById('q-service');
+
+      document.querySelectorAll('[data-service]').forEach((link) => {
+        link.addEventListener('click', () => {
+          if (serviceSelect && link.dataset.service) {
+            serviceSelect.value = link.dataset.service;
+          }
+        });
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const nameField = form.elements.name;
+        const emailField = form.elements.email;
+        const helpField = form.elements.help;
+
+        nameField.value = nameField.value.trim();
+        emailField.value = emailField.value.trim();
+        helpField.value = helpField.value.trim();
+
+        if (!form.reportValidity()) return;
+
+        const subject = `Quote request: ${form.elements.service.value}`;
+        const body = `${helpField.value}\r\n\r\nName / company: ${nameField.value}\r\nEmail: ${emailField.value}`;
+        window.location.href = `mailto:info@ithandilegroup.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      });
+    })();
+  </script>
+</body>
+</html>
